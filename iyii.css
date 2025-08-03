@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: linear-gradient(to top,#4A4B57,#305B7F);
+    color: white;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: -1px -1px 3px black;
+    position: static;
+    top: 0%;
+}
+h2{
+    text-shadow: 2px 2px 17px black, -2px -2px 17px black;
+}
+#img1{
+    margin-left: 0px;
+    margin-top: 0px;
+    width:200px;
+    height: 100px;
+}
+body{
+    background-color:black;
+}
+h1{
+    color: white;
+    text-align: center;
+    padding: 10px;
+    text-shadow: 2px 2px 12px red,-2px -2px 12px red;
+}
+nav{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 0px;
+    padding-right: 20px;
+    position: sticky;
+    padding-bottom: 0px;
+}
+#a1{
+    text-decoration: none;
+    background: blue;
+    padding: 3px;
+    color: white;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+#a1:hover{
+    background-color: red;
+}
+
+hr{
+    position: sticky;
+    top: 20px;
+}
+main{
+    color: white;
+    background: linear-gradient(to bottom , #7D8992,#1B5C92);
+    width: 70%;
+    border-radius: 27px;
+    padding: 43px;
+    justify-items: center;
+    text-align: center;
+    margin-top: 30px;
+    transition: 2s;
+}
+main:hover{
+    background: linear-gradient(to bottom, #4C4242,#5A8A81);
+}
+.h31{
+    text-align: center;
+    font-family: cursive;
+    font-size: 2em;
+    text-shadow: 1px 1px 3px red, -1px -1px 3px red;
+    color: white;
+}
+    
+main p{
+    text-align: center;
+    text-shadow: 1px 1px 5px black, -1px -1px 5px black;
+    width: 90%;
+}
+.div2{
+    justify-items: center;
+}
+#href12{
+    width: 160px;
+    height: 160px;
+    border-radius: 20px;
+    gap: 20%;
+    background-color: blue;
+}
+.div77{
+    background-attachment: blue;
+}
+.container{
+    display: flex;
+    gap: 11px;
+}
+.iyii {
+        
+        width: 100%;
+        background-color: blue;
+        margin-top: 20%;
+        height: 50px;
+    }
+@media screen and (min-width:600px) {
+    .div2{
+        margin-left: 29%;
+        margin-right: 24%;
+        margin-top: 20%;
+    }
+    .container{
+        padding-left: 16%;
+        margin-top: 10%;
+    }
+    .container #href12:hover{
+       text-decoration: none;
+        color: white;
+        font-size: large;
+        background: linear-gradient(to bottom, grey, black);
+        padding-top: 83px;
+        padding-bottom: 0px;
+        height: 100px;
+        justify-items: center; 
+    }
+    .container #href12{
+        text-decoration: none;
+        color: white;
+        font-size: large;
+        background: linear-gradient(to bottom, blue, black);
+        padding-top: 83px;
+        padding-bottom: 0px;
+        height: 100px;
+        justify-items: center;
+    }
+  
+    nav{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 0px;
+    padding-right: 20px;
+    position: sticky;
+    padding-bottom: 0px;
+    top: 0;
+    }
+    .iyii {
+        
+        width: 100%;
+        background-color: blue;
+        margin-top: 20%;
+        height: 50px;
+        color: white;
+        text-align: center;
+        padding-top: 10px;
+        align-items: center;
+    }
+    .iyii a{
+        text-decoration: none;
+        color: white;
+        
+    }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B95C5C"/>
+      <stop offset="100%" stop-color="grey"/>
+    </linearGradient>
+  </defs>
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
+        font-family="Verdana, Geneva, sans-serif" font-size="72" font-weight="700"
+        fill="url(#grad)">
+       𝔍𝔶𝔦𝔦
+  </text>
+</svg>
